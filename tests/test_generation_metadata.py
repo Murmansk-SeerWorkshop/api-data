@@ -19,9 +19,9 @@ class GenerationMetadataTests(unittest.TestCase):
         self.expected = dict(
             api_url='https://api.seerapi.com', api_version='v1',
             generator_name='solaris', generator_version='106.12.2',
-            data_source='https://github.com/Murmansk-Seer/config-sources.git',
+            data_source='https://github.com/Murmansk-SeerWorkshop/config-sources.git',
             data_version='20261106181039',
-            patch_source='https://github.com/Murmansk-Seer/patch-sources.git',
+            patch_source='https://github.com/Murmansk-SeerWorkshop/patch-sources.git',
             patch_version='6faee7c650436eb2106414d211abf1d244986999',
         )
         with sqlite3.connect(self.database) as connection:
