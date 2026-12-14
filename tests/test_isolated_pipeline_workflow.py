@@ -32,7 +32,7 @@ class IsolatedWorkflowTests(unittest.TestCase):
 
     def test_all_state_actions_pin_the_verified_implementation(self):
         text = (ROOT / '.github/workflows/main.yml').read_text()
-        refs = [line.strip().split('@', 1)[1] for line in text.splitlines() if 'uses: Murmansk-Seer/.github/.github/actions/pipeline-state@' in line]
+        refs = [line.strip().split('@', 1)[1] for line in text.splitlines() if 'uses: Murmansk-SeerWorkshop/.github/.github/actions/pipeline-state@' in line]
         self.assertEqual(refs, ['e50f91b8dc44002ce0e15cad50e88f2bd34d6210'] * 3)
 
     def test_runtime_files_are_ignored_and_removed_from_source_index(self):

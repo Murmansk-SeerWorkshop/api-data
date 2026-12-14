@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   prepare:
-    if: github.repository == 'Murmansk-Seer/api-data' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Murmansk-SeerWorkshop/api-data' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 7
     outputs:
@@ -42,12 +42,12 @@ jobs:
           site="$RUNNER_TEMP/portrait-site"
           mkdir -p "$work"
           python3 -m unittest discover -s tools/portrait-pages
-          gh api repos/Murmansk-Seer/seerapi/releases/tags/seerapi-data-latest > "$work/release.json"
-          gh release download seerapi-data-latest -R Murmansk-Seer/seerapi -D "$work" \
+          gh api repos/Murmansk-SeerWorkshop/seerapi/releases/tags/seerapi-data-latest > "$work/release.json"
+          gh release download seerapi-data-latest -R Murmansk-SeerWorkshop/seerapi -D "$work" \
             -p seerapi-data-verified.sha256 -p seer-supplement-index.json -p jiuqing_supplement.json
           for name in portrait-corrections-index.json portrait-corrections-manifest.json portrait-mapping-index.json portrait-mappings.json; do
             if jq -e --arg name "$name" 'any(.assets[]; .name == $name)' "$work/release.json" > /dev/null; then
-              gh release download seerapi-data-latest -R Murmansk-Seer/seerapi -D "$work" -p "$name"
+              gh release download seerapi-data-latest -R Murmansk-SeerWorkshop/seerapi -D "$work" -p "$name"
             fi
           done
           unified_digest="$(jq -er '.assets[]|select(.name=="seer-supplement-index.json")|.digest|select(test("^sha256:[a-f0-9]{64}$"))' "$work/release.json")"
@@ -57,7 +57,7 @@ jobs:
           for name in portrait-corrections-index.json seer-supplement-index.json portrait-mapping-index.json portrait-mappings.json; do
             route="v1/data/$name"
             live="$(curl -sSL --retry 2 --max-time 20 -o "$work/live-$name" -w '%{http_code}' \
-              "https://murmansk-seer.github.io/api-data/$route")"
+              "https://murmansk-seerworkshop.github.io/api-data/$route")"
             [[ "$live" == 200 || "$live" == 404 ]]
             if [[ ! -f "$site/$route" ]]; then
               if [[ "$live" == 200 ]]; then
@@ -98,7 +98,7 @@ jobs:
           ASSET_SNAPSHOT: ${{ needs.prepare.outputs.asset_snapshot }}
         run: |
           set -euo pipefail
-          gh api repos/Murmansk-Seer/seerapi/releases/tags/seerapi-data-latest > "$RUNNER_TEMP/release-at-deploy.json"
+          gh api repos/Murmansk-SeerWorkshop/seerapi/releases/tags/seerapi-data-latest > "$RUNNER_TEMP/release-at-deploy.json"
           [[ "$(jq -er '.assets[]|select(.name=="seerapi-data.sqlite")|.digest' "$RUNNER_TEMP/release-at-deploy.json")" == "$DB_DIGEST" ]]
           [[ "$(jq -er '.assets[]|select(.name=="seer-supplement-index.json")|.digest' "$RUNNER_TEMP/release-at-deploy.json")" == "$UNIFIED_DIGEST" ]]
           [[ "$(jq -c "[.assets[] | {name,digest}] | sort_by(.name)" "$RUNNER_TEMP/release-at-deploy.json" | sha256sum | cut -d' ' -f1)" == "$ASSET_SNAPSHOT" ]]

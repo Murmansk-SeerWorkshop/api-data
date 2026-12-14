@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-RELEASE = "https://github.com/Murmansk-Seer/seerapi/releases/download/seerapi-data-latest"
+RELEASE = "https://github.com/Murmansk-SeerWorkshop/seerapi/releases/download/seerapi-data-latest"
 INDEX = "portrait-corrections-index.json"
 UNIFIED_INDEX = "seer-supplement-index.json"
 PET_SUPPLEMENT = "jiuqing_supplement.json"
