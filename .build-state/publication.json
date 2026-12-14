@@ -1,11 +1,11 @@
 {
   "config": "22dd132bf5cf8b6ff687f6121a69d4026c067660",
   "patch": "6faee7c650436eb2106414d211abf1d244986999",
-  "sha256": "7f95376d1e770cc8577708b3d44abf95735442ee93951c070b2a0bc332b8b4ae",
-  "source_commit": "4586c9f980994a4bb60e3ff6a65343de2dc8a091",
-  "fingerprint": "10e68e023d91996c2d9ab46a164c351e27c93b38d7a72074506ef526787c5d88",
+  "sha256": "8cccaed84831dd7e1222b1db5f1f8434c97765ce53a3c261dbf8e4485097bf15",
+  "source_commit": "26ad74e0273bbbede6a92c3d4c849da9a6f89dad",
+  "fingerprint": "7f9e756e1e516dc53f0337b2a11bed96978994f5d3e75f8f9c0c383e10117955",
   "generation_id": "4cb81f40ce1284015ffb36ee812a19d89ab5c75a9e8a8c5d526021d46b4b2c5b",
-  "source_history_index_revision": "4586c9f980994a4bb60e3ff6a65343de2dc8a091",
+  "source_history_index_revision": "26ad74e0273bbbede6a92c3d4c849da9a6f89dad",
   "tooling_revision": "2bbe6288b8e6af90dade4638128554648425a5f1",
   "official_config_version": "20261211145553"
 }
