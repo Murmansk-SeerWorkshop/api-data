@@ -1,11 +1,11 @@
 {
-  "config": "e0724219c7abb8f69f290c31d371a8a9612d980d",
+  "config": "444df9ff54526d6d18a6ac75915f91ae31e148d1",
   "patch": "45b8bc9cc142f288a1fc8fd8ca511371a967c0bc",
-  "sha256": "6581e7ae05a65e1dc69b203d9ebf8d228fe754f4064c397a6543e57826c4fb24",
-  "source_commit": "eda317b47212043fc3e7c49a67af6add8caa6c07",
-  "fingerprint": "7f5db4644d704905a0501c4d53248ca9c3c0324d3b00fd485de926a114442cea",
-  "generation_id": "97768d363348e122651f5a83d63713ef622415c1582bc801c4c7c3a042ba43d6",
-  "source_history_index_revision": "eda317b47212043fc3e7c49a67af6add8caa6c07",
+  "sha256": "1b531cb3ed418b72eaa804b0adb0e82f79d79a11ff04ab2ad558a8c2b3e68885",
+  "source_commit": "0cf8ebe172d105eafc1a2a9738e0f935e7bd6df2",
+  "fingerprint": "0017de3b6c7c89dc9231d0d1ca51ba6220013815d2de6281fb6f1e3a443a0b5e",
+  "generation_id": "0ca22e9f1f6aefb5b101b3c2135a24b77df69e4d7d4e55c59f4dd8cb641ad1a8",
+  "source_history_index_revision": "0cf8ebe172d105eafc1a2a9738e0f935e7bd6df2",
   "tooling_revision": "cd3631f32e3be043d5007100c02870821c1b2206",
   "official_config_version": "20261211145553"
 }
