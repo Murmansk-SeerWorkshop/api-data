@@ -1,5 +1,5 @@
 {
-  "count": 4943,
+  "count": 4947,
   "next": null,
   "previous": null,
   "first": null,
@@ -24706,6 +24706,26 @@
       "name": "髓影·多尔西斯"
     },
     {
+      "id": 4975,
+      "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4975",
+      "name": "腐髑·卡德维尔"
+    },
+    {
+      "id": 4976,
+      "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4976",
+      "name": "神代·魔焰猩猩"
+    },
+    {
+      "id": 4977,
+      "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4977",
+      "name": "神代·鲁斯王"
+    },
+    {
+      "id": 4978,
+      "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4978",
+      "name": "神代·丽莎布布"
+    },
+    {
       "id": 4995,
       "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4995",
       "name": "镇世神岳·玄武"
@@ -24721,5 +24741,5 @@
       "name": "九青"
     }
   ],
-  "hash": "c470dec2"
+  "hash": "b7c6cced"
 }

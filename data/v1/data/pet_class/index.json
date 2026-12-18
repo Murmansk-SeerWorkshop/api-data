@@ -1,5 +1,5 @@
 {
-  "count": 3623,
+  "count": 3627,
   "next": null,
   "previous": null,
   "first": null,
@@ -18106,6 +18106,26 @@
       "name": null
     },
     {
+      "id": 3636,
+      "url": "https://api.seerapi.com/v1/pet_class/3636",
+      "name": null
+    },
+    {
+      "id": 3637,
+      "url": "https://api.seerapi.com/v1/pet_class/3637",
+      "name": null
+    },
+    {
+      "id": 3638,
+      "url": "https://api.seerapi.com/v1/pet_class/3638",
+      "name": null
+    },
+    {
+      "id": 3639,
+      "url": "https://api.seerapi.com/v1/pet_class/3639",
+      "name": null
+    },
+    {
       "id": 3656,
       "url": "https://api.seerapi.com/v1/pet_class/3656",
       "name": null
@@ -18121,5 +18141,5 @@
       "name": null
     }
   ],
-  "hash": "710be5f4"
+  "hash": "6def11ef"
 }

@@ -152,10 +152,14 @@
       "url": "https://api.seerapi.com/v1/skill/38655"
     },
     {
+      "id": 38685,
+      "url": "https://api.seerapi.com/v1/skill/38685"
+    },
+    {
       "id": 36801,
       "url": "https://api.seerapi.com/v1/skill/36801"
     }
   ],
   "tag": [],
-  "hash": "6f1eac99"
+  "hash": "6d4f4498"
 }
