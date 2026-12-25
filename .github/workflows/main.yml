@@ -46,7 +46,7 @@ jobs:
             SOLARIS_DATA_SOURCE: https://github.com/Murmansk-SeerWorkshop/config-sources.git
             SOLARIS_PATCH_SOURCE: https://github.com/Murmansk-SeerWorkshop/patch-sources.git
             BASE_OUTPUT_DIR: data
-            SEERAPI_TOOLING_REVISION: f60ff659ec82216ae3c4a5338908a4c04eb97c3a
+            SEERAPI_TOOLING_REVISION: 198631988c54177730d4a598dcf1f9539ef21833
             HAS_BLOB_CONFIG: ${{ secrets.BLOB_TOKEN != '' && secrets.BLOB_PROJECT_ID != '' && secrets.BLOB_STORE_NAME != '' }}
 
         steps:
