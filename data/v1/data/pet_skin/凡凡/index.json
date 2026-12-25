@@ -3,7 +3,7 @@
     "75": {
       "id": 75,
       "name": "凡凡",
-      "resource_id": 1400075,
+      "resource_id": 2997,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "497f829c"
+  "hash": "f6ae4836"
 }

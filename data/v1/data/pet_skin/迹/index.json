@@ -3,7 +3,7 @@
     "565": {
       "id": 565,
       "name": "迹",
-      "resource_id": 1400565,
+      "resource_id": 4502,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "3679138"
+  "hash": "5707234c"
 }

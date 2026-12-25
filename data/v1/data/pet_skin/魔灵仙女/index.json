@@ -3,7 +3,7 @@
     "405": {
       "id": 405,
       "name": "魔灵仙女",
-      "resource_id": 1400405,
+      "resource_id": 2798,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "32a5adec"
+  "hash": "25a039e7"
 }

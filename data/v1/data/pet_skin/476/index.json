@@ -1,7 +1,7 @@
 {
   "id": 476,
   "name": "兰斯洛特",
-  "resource_id": 1400476,
+  "resource_id": 2736,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "cab4c8f3"
+  "hash": "ad9353b2"
 }

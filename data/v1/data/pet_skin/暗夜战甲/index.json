@@ -3,7 +3,7 @@
     "41": {
       "id": 41,
       "name": "暗夜战甲",
-      "resource_id": 1400041,
+      "resource_id": 2434,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "31e4201"
+  "hash": "b933cbfb"
 }

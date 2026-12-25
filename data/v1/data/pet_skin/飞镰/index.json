@@ -3,7 +3,7 @@
     "555": {
       "id": 555,
       "name": "飞镰",
-      "resource_id": 1400555,
+      "resource_id": 3233,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c5eea721"
+  "hash": "8ed50f05"
 }

@@ -3,7 +3,7 @@
     "753": {
       "id": 753,
       "name": "钢牙鲨",
-      "resource_id": 1400753,
+      "resource_id": 34,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c100a9a2"
+  "hash": "fdac6863"
 }

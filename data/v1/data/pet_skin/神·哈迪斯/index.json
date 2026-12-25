@@ -3,7 +3,7 @@
     "11": {
       "id": 11,
       "name": "神·哈迪斯",
-      "resource_id": 1400011,
+      "resource_id": 2713,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "ed33c3b"
+  "hash": "619ea302"
 }

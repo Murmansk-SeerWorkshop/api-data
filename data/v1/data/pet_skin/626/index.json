@@ -1,7 +1,7 @@
 {
   "id": 626,
   "name": "丽莎布布",
-  "resource_id": 1400626,
+  "resource_id": 303,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "afdf6251"
+  "hash": "4e035993"
 }

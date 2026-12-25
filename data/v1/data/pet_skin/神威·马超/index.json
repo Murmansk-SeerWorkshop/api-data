@@ -3,7 +3,7 @@
     "26": {
       "id": 26,
       "name": "神威·马超",
-      "resource_id": 1400026,
+      "resource_id": 2500,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "37f49f7d"
+  "hash": "9b0b8b0b"
 }

@@ -1,7 +1,7 @@
 {
   "id": 847,
   "name": "艾丽娅",
-  "resource_id": 1400847,
+  "resource_id": 3403,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "dcf70a3b"
+  "hash": "9f2af144"
 }

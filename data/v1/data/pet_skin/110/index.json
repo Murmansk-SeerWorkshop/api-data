@@ -1,7 +1,7 @@
 {
   "id": 110,
   "name": "斯蒂亚",
-  "resource_id": 1400110,
+  "resource_id": 1588,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "b264a2fa"
+  "hash": "bebf0bbf"
 }

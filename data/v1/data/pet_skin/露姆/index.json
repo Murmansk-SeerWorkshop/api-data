@@ -3,7 +3,7 @@
     "602": {
       "id": 602,
       "name": "露姆",
-      "resource_id": 1400602,
+      "resource_id": 4060,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "aa241fd7"
+  "hash": "ef7648c3"
 }

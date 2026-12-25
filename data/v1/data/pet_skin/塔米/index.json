@@ -3,7 +3,7 @@
     "62": {
       "id": 62,
       "name": "塔米",
-      "resource_id": 1400062,
+      "resource_id": 273,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "e7c9ca01"
+  "hash": "6e5e6514"
 }

@@ -3,7 +3,7 @@
     "197": {
       "id": 197,
       "name": "奈瑞",
-      "resource_id": 1400197,
+      "resource_id": 3339,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "9916cd36"
+  "hash": "2d0183b5"
 }

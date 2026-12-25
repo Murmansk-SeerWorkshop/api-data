@@ -3,7 +3,7 @@
     "453": {
       "id": 453,
       "name": "小豆芽",
-      "resource_id": 1400453,
+      "resource_id": 27,
       "enemy_resource_id": null,
       "card_price": 8,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "772c343e"
+  "hash": "cad5f4fb"
 }

@@ -3,7 +3,7 @@
     "119": {
       "id": 119,
       "name": "凯普斯",
-      "resource_id": 1400119,
+      "resource_id": 1688,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "e55a471a"
+  "hash": "bbc019c6"
 }

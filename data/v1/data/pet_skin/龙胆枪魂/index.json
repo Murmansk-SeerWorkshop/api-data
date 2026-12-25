@@ -3,7 +3,7 @@
     "33": {
       "id": 33,
       "name": "龙胆枪魂",
-      "resource_id": 1400033,
+      "resource_id": 2567,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "f3ea10bc"
+  "hash": "9e21debe"
 }

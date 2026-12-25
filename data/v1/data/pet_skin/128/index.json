@@ -1,7 +1,7 @@
 {
   "id": 128,
   "name": "咤德",
-  "resource_id": 1400128,
+  "resource_id": 2635,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "82b14e13"
+  "hash": "68dc31c0"
 }

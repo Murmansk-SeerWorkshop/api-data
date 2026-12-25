@@ -1,7 +1,7 @@
 {
   "id": 106,
   "name": "布鲁克克",
-  "resource_id": 1400106,
+  "resource_id": 110,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "8b88baf2"
+  "hash": "50d788f1"
 }

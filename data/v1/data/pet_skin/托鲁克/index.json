@@ -3,7 +3,7 @@
     "114": {
       "id": 114,
       "name": "托鲁克",
-      "resource_id": 1400114,
+      "resource_id": 865,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "574": {
       "id": 574,
       "name": "托鲁克",
-      "resource_id": 1400574,
+      "resource_id": 865,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "2732e15"
+  "hash": "2a7923f4"
 }

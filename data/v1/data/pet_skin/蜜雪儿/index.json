@@ -3,7 +3,7 @@
     "480": {
       "id": 480,
       "name": "蜜雪儿",
-      "resource_id": 1400480,
+      "resource_id": 3920,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "12e8777d"
+  "hash": "860f8ecf"
 }

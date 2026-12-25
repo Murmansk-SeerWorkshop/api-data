@@ -3,7 +3,7 @@
     "123": {
       "id": 123,
       "name": "米瑞斯",
-      "resource_id": 1400123,
+      "resource_id": 1758,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "cba2d487"
+  "hash": "326925af"
 }

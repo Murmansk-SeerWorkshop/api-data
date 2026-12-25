@@ -1,5 +1,5 @@
 {
-  "count": 4947,
+  "count": 4949,
   "next": null,
   "previous": null,
   "first": null,
@@ -24726,6 +24726,16 @@
       "name": "神代·丽莎布布"
     },
     {
+      "id": 4979,
+      "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4979",
+      "name": "汐洛"
+    },
+    {
+      "id": 4980,
+      "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4980",
+      "name": "帕多露"
+    },
+    {
       "id": 4995,
       "url": "https://api.seerapi.com/v1/pet_encyclopedia_entry/4995",
       "name": "镇世神岳·玄武"
@@ -24741,5 +24751,5 @@
       "name": "九青"
     }
   ],
-  "hash": "b7c6cced"
+  "hash": "68e3e65b"
 }

@@ -3,7 +3,7 @@
     "866": {
       "id": 866,
       "name": "格劳瑞",
-      "resource_id": 1400866,
+      "resource_id": 3150,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "44155806"
+  "hash": "1e2a2708"
 }

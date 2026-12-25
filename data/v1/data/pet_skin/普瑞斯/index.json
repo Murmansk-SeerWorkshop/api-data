@@ -3,7 +3,7 @@
     "121": {
       "id": 121,
       "name": "普瑞斯",
-      "resource_id": 1400121,
+      "resource_id": 1755,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "ed18cef4"
+  "hash": "c89cc4a0"
 }

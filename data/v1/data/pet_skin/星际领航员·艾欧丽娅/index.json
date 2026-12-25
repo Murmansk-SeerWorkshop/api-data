@@ -27,7 +27,7 @@
     "840": {
       "id": 840,
       "name": "星际领航员·艾欧丽娅",
-      "resource_id": 1400840,
+      "resource_id": 1400812,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -49,5 +49,5 @@
       "sub_type": null
     }
   },
-  "hash": "45a6fd06"
+  "hash": "e0669290"
 }

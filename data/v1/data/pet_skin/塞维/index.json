@@ -3,7 +3,7 @@
     "66": {
       "id": 66,
       "name": "塞维",
-      "resource_id": 1400066,
+      "resource_id": 412,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "d537ab0e"
+  "hash": "dd600224"
 }

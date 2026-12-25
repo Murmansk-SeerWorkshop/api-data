@@ -3,7 +3,7 @@
     "524": {
       "id": 524,
       "name": "特罗斯",
-      "resource_id": 1400524,
+      "resource_id": 4310,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "3a2097dd"
+  "hash": "bb748487"
 }

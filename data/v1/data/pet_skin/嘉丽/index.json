@@ -3,7 +3,7 @@
     "99": {
       "id": 99,
       "name": "嘉丽",
-      "resource_id": 1400099,
+      "resource_id": 2786,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "8bfee158"
+  "hash": "562cfc4d"
 }

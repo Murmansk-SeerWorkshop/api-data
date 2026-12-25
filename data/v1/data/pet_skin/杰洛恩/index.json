@@ -3,7 +3,7 @@
     "676": {
       "id": 676,
       "name": "杰洛恩",
-      "resource_id": 1400676,
+      "resource_id": 591,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "19eec3a5"
+  "hash": "fe917c2d"
 }

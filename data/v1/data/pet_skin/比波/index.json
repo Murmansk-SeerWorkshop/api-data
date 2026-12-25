@@ -3,7 +3,7 @@
     "15": {
       "id": 15,
       "name": "比波",
-      "resource_id": 1400015,
+      "resource_id": 11,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "76acd329"
+  "hash": "35cb72f1"
 }

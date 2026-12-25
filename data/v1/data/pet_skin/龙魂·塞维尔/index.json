@@ -3,7 +3,7 @@
     "63": {
       "id": 63,
       "name": "龙魂·塞维尔",
-      "resource_id": 1400063,
+      "resource_id": 2547,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "75400d78"
+  "hash": "46e6b8a4"
 }

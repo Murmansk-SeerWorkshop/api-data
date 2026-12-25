@@ -1,7 +1,7 @@
 {
   "id": 29,
   "name": "利斯塔",
-  "resource_id": 1400029,
+  "resource_id": 3090,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "b254f264"
+  "hash": "b3608d02"
 }

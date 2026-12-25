@@ -3,7 +3,7 @@
     "39": {
       "id": 39,
       "name": "瞳之战甲",
-      "resource_id": 1400039,
+      "resource_id": 2475,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "17017b94"
+  "hash": "d5aca1d"
 }

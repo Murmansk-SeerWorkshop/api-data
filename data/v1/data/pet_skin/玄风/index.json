@@ -3,7 +3,7 @@
     "49": {
       "id": 49,
       "name": "玄风",
-      "resource_id": 1400049,
+      "resource_id": 2668,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c80b6608"
+  "hash": "2bd8b3a3"
 }

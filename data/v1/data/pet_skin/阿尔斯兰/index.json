@@ -3,7 +3,7 @@
     "683": {
       "id": 683,
       "name": "阿尔斯兰",
-      "resource_id": 1400683,
+      "resource_id": 3223,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "68749198"
+  "hash": "f7bbbc59"
 }

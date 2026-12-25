@@ -3,7 +3,7 @@
     "118": {
       "id": 118,
       "name": "凯普特",
-      "resource_id": 1400118,
+      "resource_id": 1689,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "9494052e"
+  "hash": "83b2b170"
 }

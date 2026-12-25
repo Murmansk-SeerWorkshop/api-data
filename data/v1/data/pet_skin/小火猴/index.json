@@ -3,7 +3,7 @@
     "630": {
       "id": 630,
       "name": "小火猴",
-      "resource_id": 1400630,
+      "resource_id": 7,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "473e6794"
+  "hash": "7a9b9200"
 }

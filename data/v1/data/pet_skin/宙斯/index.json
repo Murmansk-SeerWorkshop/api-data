@@ -3,7 +3,7 @@
     "72": {
       "id": 72,
       "name": "宙斯",
-      "resource_id": 1400072,
+      "resource_id": 1958,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "d25b5046"
+  "hash": "6d9e463"
 }

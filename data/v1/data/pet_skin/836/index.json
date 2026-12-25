@@ -1,7 +1,7 @@
 {
   "id": 836,
   "name": "派鲁基达",
-  "resource_id": 1400836,
+  "resource_id": 73,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "bd6d6022"
+  "hash": "123456e"
 }

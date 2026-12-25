@@ -3,7 +3,7 @@
     "21": {
       "id": 21,
       "name": "邪眼魔君",
-      "resource_id": 1400021,
+      "resource_id": 2803,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "499": {
       "id": 499,
       "name": "邪眼魔君",
-      "resource_id": 1400499,
+      "resource_id": 2803,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "ffda71ea"
+  "hash": "6e2aaf86"
 }

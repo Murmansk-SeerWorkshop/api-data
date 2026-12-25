@@ -3,7 +3,7 @@
     "51": {
       "id": 51,
       "name": "净天云神",
-      "resource_id": 1400051,
+      "resource_id": 2585,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "90e3ec84"
+  "hash": "50c35219"
 }

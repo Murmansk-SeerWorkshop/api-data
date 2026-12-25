@@ -3,7 +3,7 @@
     "422": {
       "id": 422,
       "name": "混沌地王莱茵哈特",
-      "resource_id": 1400422,
+      "resource_id": 3516,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "22a4903a"
+  "hash": "3c201550"
 }

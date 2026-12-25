@@ -3,7 +3,7 @@
     "44": {
       "id": 44,
       "name": "圣甲狂战",
-      "resource_id": 1400044,
+      "resource_id": 2417,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "6ce968af"
+  "hash": "47d6771"
 }

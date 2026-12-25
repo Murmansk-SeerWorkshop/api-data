@@ -3,7 +3,7 @@
     "515": {
       "id": 515,
       "name": "王·萨格罗斯",
-      "resource_id": 1400515,
+      "resource_id": 3054,
       "enemy_resource_id": null,
       "card_price": 15,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "15976b0c"
+  "hash": "6ed73021"
 }

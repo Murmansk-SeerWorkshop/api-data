@@ -3,7 +3,7 @@
     "438": {
       "id": 438,
       "name": "英卡洛斯",
-      "resource_id": 1400438,
+      "resource_id": 124,
       "enemy_resource_id": null,
       "card_price": 20,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "7828a562"
+  "hash": "64b2da55"
 }

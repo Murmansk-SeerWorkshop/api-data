@@ -3,7 +3,7 @@
     "107": {
       "id": 107,
       "name": "布鲁布",
-      "resource_id": 1400107,
+      "resource_id": 109,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "a97b8889"
+  "hash": "1aa86284"
 }

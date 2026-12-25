@@ -3,7 +3,7 @@
     "43": {
       "id": 43,
       "name": "大地战甲",
-      "resource_id": 1400043,
+      "resource_id": 2423,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "2ed31757"
+  "hash": "50c8cb11"
 }

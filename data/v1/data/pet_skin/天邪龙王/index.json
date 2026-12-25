@@ -3,7 +3,7 @@
     "7": {
       "id": 7,
       "name": "天邪龙王",
-      "resource_id": 1400007,
+      "resource_id": 2652,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "228": {
       "id": 228,
       "name": "天邪龙王",
-      "resource_id": 1400228,
+      "resource_id": 2652,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "a0e94682"
+  "hash": "62f21b15"
 }

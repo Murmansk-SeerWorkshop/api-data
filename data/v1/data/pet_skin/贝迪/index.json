@@ -3,7 +3,7 @@
     "109": {
       "id": 109,
       "name": "贝迪",
-      "resource_id": 1400109,
+      "resource_id": 2588,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "e3ecaee2"
+  "hash": "4600f39c"
 }

@@ -1,7 +1,7 @@
 {
   "id": 870,
   "name": "阿克希亚",
-  "resource_id": 1400870,
+  "resource_id": 50,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "bda7b538"
+  "hash": "fd0f34f6"
 }

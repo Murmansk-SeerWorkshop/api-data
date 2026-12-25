@@ -3,7 +3,7 @@
     "96": {
       "id": 96,
       "name": "阿德",
-      "resource_id": 1400096,
+      "resource_id": 2962,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "fc7c75f6"
+  "hash": "e4eb222c"
 }

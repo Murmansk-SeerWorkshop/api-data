@@ -1,7 +1,7 @@
 {
   "id": 807,
   "name": "上古炎兽",
-  "resource_id": 1400807,
+  "resource_id": 393,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "83a884f6"
+  "hash": "d2fda7b8"
 }

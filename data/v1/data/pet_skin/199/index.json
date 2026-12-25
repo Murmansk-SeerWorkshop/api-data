@@ -1,7 +1,7 @@
 {
   "id": 199,
   "name": "小莫",
-  "resource_id": 1400199,
+  "resource_id": 3353,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "bb1ec233"
+  "hash": "12891905"
 }

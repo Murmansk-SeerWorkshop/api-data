@@ -3,7 +3,7 @@
     "74": {
       "id": 74,
       "name": "千夜",
-      "resource_id": 1400074,
+      "resource_id": 3002,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "9615c9c6"
+  "hash": "c951c410"
 }

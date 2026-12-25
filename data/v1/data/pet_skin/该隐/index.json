@@ -3,7 +3,7 @@
     "581": {
       "id": 581,
       "name": "该隐",
-      "resource_id": 1400581,
+      "resource_id": 475,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "37e7ccac"
+  "hash": "9978ea53"
 }

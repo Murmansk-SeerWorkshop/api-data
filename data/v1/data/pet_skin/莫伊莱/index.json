@@ -3,7 +3,7 @@
     "643": {
       "id": 643,
       "name": "莫伊莱",
-      "resource_id": 1400643,
+      "resource_id": 4210,
       "enemy_resource_id": null,
       "card_price": 15,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "a99bc619"
+  "hash": "572d866e"
 }

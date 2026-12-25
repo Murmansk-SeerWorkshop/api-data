@@ -3,7 +3,7 @@
     "561": {
       "id": 561,
       "name": "风之子·岚",
-      "resource_id": 1400561,
+      "resource_id": 4113,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "69faed1f"
+  "hash": "e9000f1"
 }

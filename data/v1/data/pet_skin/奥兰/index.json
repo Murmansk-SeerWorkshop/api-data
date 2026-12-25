@@ -3,7 +3,7 @@
     "529": {
       "id": 529,
       "name": "奥兰",
-      "resource_id": 1400529,
+      "resource_id": 3484,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "ca469bcd"
+  "hash": "793bdd12"
 }

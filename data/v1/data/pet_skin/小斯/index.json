@@ -3,7 +3,7 @@
     "102": {
       "id": 102,
       "name": "小斯",
-      "resource_id": 1400102,
+      "resource_id": 2737,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "53301cce"
+  "hash": "e1be5e50"
 }

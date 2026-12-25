@@ -3,7 +3,7 @@
     "271": {
       "id": 271,
       "name": "迈尔斯",
-      "resource_id": 1400271,
+      "resource_id": 1204,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "4f205769"
+  "hash": "94415f3f"
 }

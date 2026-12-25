@@ -3,7 +3,7 @@
     "56": {
       "id": 56,
       "name": "库贝多",
-      "resource_id": 1400056,
+      "resource_id": 1728,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "a7f759fd"
+  "hash": "116e35f6"
 }

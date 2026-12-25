@@ -27,7 +27,7 @@
     "779": {
       "id": 779,
       "name": "游明星空·星礼",
-      "resource_id": 1400779,
+      "resource_id": 1400519,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -49,5 +49,5 @@
       "sub_type": null
     }
   },
-  "hash": "f3cae9d2"
+  "hash": "4f7a09b8"
 }

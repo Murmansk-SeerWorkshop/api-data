@@ -3,7 +3,7 @@
     "273": {
       "id": 273,
       "name": "圣魂迈尔斯",
-      "resource_id": 1400273,
+      "resource_id": 2910,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "3a509192"
+  "hash": "1ce77350"
 }

@@ -3,7 +3,7 @@
     "433": {
       "id": 433,
       "name": "艾辛格",
-      "resource_id": 1400433,
+      "resource_id": 2001,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "dba16978"
+  "hash": "c83fd8dc"
 }

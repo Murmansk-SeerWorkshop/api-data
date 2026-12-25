@@ -3,7 +3,7 @@
     "48": {
       "id": 48,
       "name": "玄元风神",
-      "resource_id": 1400048,
+      "resource_id": 2680,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "30fbd9fc"
+  "hash": "60d9dd36"
 }

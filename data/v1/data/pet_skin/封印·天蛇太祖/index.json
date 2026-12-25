@@ -3,7 +3,7 @@
     "19": {
       "id": 19,
       "name": "封印·天蛇太祖",
-      "resource_id": 1400019,
+      "resource_id": 2684,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "b086f2f2"
+  "hash": "bcc0f3bd"
 }

@@ -3,7 +3,7 @@
     "55": {
       "id": 55,
       "name": "库贝恶",
-      "resource_id": 1400055,
+      "resource_id": 1729,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "5b91c9f4"
+  "hash": "9d2d0fdb"
 }

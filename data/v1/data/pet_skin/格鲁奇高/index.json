@@ -3,7 +3,7 @@
     "103": {
       "id": 103,
       "name": "格鲁奇高",
-      "resource_id": 1400103,
+      "resource_id": 64,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "a06fb178"
+  "hash": "ecf05382"
 }

@@ -3,7 +3,7 @@
     "64": {
       "id": 64,
       "name": "塞维利亚",
-      "resource_id": 1400064,
+      "resource_id": 2138,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "4a9fbbc5"
+  "hash": "b3b8f4ac"
 }

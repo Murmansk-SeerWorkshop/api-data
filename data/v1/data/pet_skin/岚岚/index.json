@@ -3,7 +3,7 @@
     "24": {
       "id": 24,
       "name": "岚岚",
-      "resource_id": 1400024,
+      "resource_id": 3110,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "5ad1c33"
+  "hash": "f223dcbd"
 }

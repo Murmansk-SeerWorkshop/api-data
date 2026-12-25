@@ -3,7 +3,7 @@
     "97": {
       "id": 97,
       "name": "柯尔",
-      "resource_id": 1400097,
+      "resource_id": 2843,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "5a019a0"
+  "hash": "4b4e7ff8"
 }

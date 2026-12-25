@@ -3,7 +3,7 @@
     "18": {
       "id": 18,
       "name": "天蛇太祖",
-      "resource_id": 1400018,
+      "resource_id": 2694,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "eca5a9c4"
+  "hash": "372d3940"
 }

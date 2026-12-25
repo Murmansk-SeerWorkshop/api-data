@@ -3,7 +3,7 @@
     "94": {
       "id": 94,
       "name": "潘多拉",
-      "resource_id": 1400094,
+      "resource_id": 2518,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "7ce0680"
+  "hash": "1a5c2cbf"
 }

@@ -3,7 +3,7 @@
     "272": {
       "id": 272,
       "name": "圣迈尔斯",
-      "resource_id": 1400272,
+      "resource_id": 2347,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "4d13049b"
+  "hash": "7e41d0ad"
 }

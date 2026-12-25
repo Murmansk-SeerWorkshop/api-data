@@ -3,7 +3,7 @@
     "637": {
       "id": 637,
       "name": "阿娅",
-      "resource_id": 1400637,
+      "resource_id": 3399,
       "enemy_resource_id": null,
       "card_price": 15,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "846": {
       "id": 846,
       "name": "阿娅",
-      "resource_id": 1400846,
+      "resource_id": 3399,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "c7d4cbc8"
+  "hash": "5c67b9cb"
 }

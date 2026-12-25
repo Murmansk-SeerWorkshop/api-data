@@ -1,7 +1,7 @@
 {
   "id": 10,
   "name": "小优",
-  "resource_id": 1400010,
+  "resource_id": 3138,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "89ff8e03"
+  "hash": "87ac7e09"
 }

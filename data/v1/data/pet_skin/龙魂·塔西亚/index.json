@@ -3,7 +3,7 @@
     "67": {
       "id": 67,
       "name": "龙魂·塔西亚",
-      "resource_id": 1400067,
+      "resource_id": 2543,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "2b23b146"
+  "hash": "a0ff0bf6"
 }

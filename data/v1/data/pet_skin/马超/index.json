@@ -3,7 +3,7 @@
     "27": {
       "id": 27,
       "name": "马超",
-      "resource_id": 1400027,
+      "resource_id": 2261,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "b3ec54dc"
+  "hash": "493abe85"
 }

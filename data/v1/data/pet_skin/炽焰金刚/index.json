@@ -3,7 +3,7 @@
     "84": {
       "id": 84,
       "name": "炽焰金刚",
-      "resource_id": 1400084,
+      "resource_id": 2221,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "ad98a899"
+  "hash": "40034bf1"
 }

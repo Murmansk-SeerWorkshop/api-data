@@ -3,7 +3,7 @@
     "725": {
       "id": 725,
       "name": "北冥·玄武",
-      "resource_id": 1400725,
+      "resource_id": 3010,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "210414f3"
+  "hash": "63f8e054"
 }

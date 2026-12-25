@@ -3,7 +3,7 @@
     "73": {
       "id": 73,
       "name": "宇",
-      "resource_id": 1400073,
+      "resource_id": 1957,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "44d3e069"
+  "hash": "ba38f52c"
 }

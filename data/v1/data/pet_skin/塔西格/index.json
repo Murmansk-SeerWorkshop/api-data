@@ -3,7 +3,7 @@
     "68": {
       "id": 68,
       "name": "塔西格",
-      "resource_id": 1400068,
+      "resource_id": 2105,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "1377785c"
+  "hash": "30a0a226"
 }

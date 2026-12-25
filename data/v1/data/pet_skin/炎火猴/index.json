@@ -3,7 +3,7 @@
     "87": {
       "id": 87,
       "name": "炎火猴",
-      "resource_id": 1400087,
+      "resource_id": 307,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "649": {
       "id": 649,
       "name": "炎火猴",
-      "resource_id": 1400649,
+      "resource_id": 307,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "8cc005b9"
+  "hash": "8aa2fc28"
 }

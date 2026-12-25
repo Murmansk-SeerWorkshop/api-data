@@ -3,7 +3,7 @@
     "407": {
       "id": 407,
       "name": "超合金塔克林",
-      "resource_id": 1400407,
+      "resource_id": 2536,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "425": {
       "id": 425,
       "name": "超合金塔克林",
-      "resource_id": 1400425,
+      "resource_id": 2536,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "af56bb84"
+  "hash": "80b21857"
 }

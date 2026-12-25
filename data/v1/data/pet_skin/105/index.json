@@ -1,7 +1,7 @@
 {
   "id": 105,
   "name": "格林",
-  "resource_id": 1400105,
+  "resource_id": 62,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "93f606c3"
+  "hash": "b2a9577"
 }

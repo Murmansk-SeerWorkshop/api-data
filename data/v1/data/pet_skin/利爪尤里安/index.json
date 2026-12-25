@@ -3,7 +3,7 @@
     "91": {
       "id": 91,
       "name": "利爪尤里安",
-      "resource_id": 1400091,
+      "resource_id": 305,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "4cd6dd97"
+  "hash": "5000de10"
 }

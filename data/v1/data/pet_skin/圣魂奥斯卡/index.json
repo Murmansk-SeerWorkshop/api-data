@@ -3,7 +3,7 @@
     "276": {
       "id": 276,
       "name": "圣魂奥斯卡",
-      "resource_id": 1400276,
+      "resource_id": 2916,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "b4e0c1ac"
+  "hash": "f90640a8"
 }

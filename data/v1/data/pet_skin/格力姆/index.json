@@ -3,7 +3,7 @@
     "104": {
       "id": 104,
       "name": "格力姆",
-      "resource_id": 1400104,
+      "resource_id": 63,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "d1c6c503"
+  "hash": "7e0a7ba3"
 }

@@ -3,7 +3,7 @@
     "50": {
       "id": 50,
       "name": "风风",
-      "resource_id": 1400050,
+      "resource_id": 2633,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "22f80952"
+  "hash": "5762ef56"
 }

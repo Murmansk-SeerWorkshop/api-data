@@ -3,7 +3,7 @@
     "52": {
       "id": 52,
       "name": "凌云",
-      "resource_id": 1400052,
+      "resource_id": 2569,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "b9d4eab3"
+  "hash": "427ad585"
 }

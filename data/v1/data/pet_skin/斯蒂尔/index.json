@@ -3,7 +3,7 @@
     "111": {
       "id": 111,
       "name": "斯蒂尔",
-      "resource_id": 1400111,
+      "resource_id": 1587,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "e88619e8"
+  "hash": "2cb1faec"
 }

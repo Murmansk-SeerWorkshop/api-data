@@ -3,7 +3,7 @@
     "770": {
       "id": 770,
       "name": "鲨鱼辣椒",
-      "resource_id": 1400770,
+      "resource_id": 4826,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "f50e44e7"
+  "hash": "a59a147b"
 }

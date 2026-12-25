@@ -3,7 +3,7 @@
     "696": {
       "id": 696,
       "name": "炽凰·朱雀",
-      "resource_id": 1400696,
+      "resource_id": 2676,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "f8d45f2d"
+  "hash": "896155a7"
 }

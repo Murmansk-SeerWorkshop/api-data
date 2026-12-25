@@ -3,7 +3,7 @@
     "113": {
       "id": 113,
       "name": "瑞诺",
-      "resource_id": 1400113,
+      "resource_id": 928,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "612228f4"
+  "hash": "10d2d99e"
 }

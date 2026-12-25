@@ -3,7 +3,7 @@
     "92": {
       "id": 92,
       "name": "伊优达",
-      "resource_id": 1400092,
+      "resource_id": 304,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "648": {
       "id": 648,
       "name": "伊优达",
-      "resource_id": 1400648,
+      "resource_id": 304,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "23761041"
+  "hash": "fd5f390a"
 }

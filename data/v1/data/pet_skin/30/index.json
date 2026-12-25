@@ -1,7 +1,7 @@
 {
   "id": 30,
   "name": "利尔",
-  "resource_id": 1400030,
+  "resource_id": 3089,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "ee629857"
+  "hash": "2738e391"
 }

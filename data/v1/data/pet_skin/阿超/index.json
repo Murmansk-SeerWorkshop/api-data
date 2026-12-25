@@ -3,7 +3,7 @@
     "28": {
       "id": 28,
       "name": "阿超",
-      "resource_id": 1400028,
+      "resource_id": 2260,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "4270fe7e"
+  "hash": "3dcb139e"
 }

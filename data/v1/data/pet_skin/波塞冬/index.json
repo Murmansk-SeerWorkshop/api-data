@@ -3,7 +3,7 @@
     "859": {
       "id": 859,
       "name": "波塞冬",
-      "resource_id": 1400859,
+      "resource_id": 2354,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "25693c11"
+  "hash": "6fc0e0fa"
 }

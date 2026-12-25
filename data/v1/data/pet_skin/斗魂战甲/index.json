@@ -3,7 +3,7 @@
     "45": {
       "id": 45,
       "name": "斗魂战甲",
-      "resource_id": 1400045,
+      "resource_id": 2410,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c61951be"
+  "hash": "1e6d1d15"
 }

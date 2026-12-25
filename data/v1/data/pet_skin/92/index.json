@@ -1,7 +1,7 @@
 {
   "id": 92,
   "name": "伊优达",
-  "resource_id": 1400092,
+  "resource_id": 304,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "d8643dd4"
+  "hash": "85a0db34"
 }

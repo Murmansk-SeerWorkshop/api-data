@@ -24,7 +24,7 @@
     "780": {
       "id": 780,
       "name": "碧意良宵·星礼",
-      "resource_id": 1400780,
+      "resource_id": 1400695,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "5a7f5f8d"
+  "hash": "73b85d30"
 }

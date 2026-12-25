@@ -3,7 +3,7 @@
     "100": {
       "id": 100,
       "name": "小丽",
-      "resource_id": 1400100,
+      "resource_id": 2785,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "ef1aeb2b"
+  "hash": "36682e23"
 }

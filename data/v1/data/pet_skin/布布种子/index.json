@@ -3,7 +3,7 @@
     "624": {
       "id": 624,
       "name": "布布种子",
-      "resource_id": 1400624,
+      "resource_id": 1,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c6868e94"
+  "hash": "5e880fb1"
 }

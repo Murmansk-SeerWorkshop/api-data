@@ -3,7 +3,7 @@
     "585": {
       "id": 585,
       "name": "艾里克",
-      "resource_id": 1400585,
+      "resource_id": 1364,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "57de8211"
+  "hash": "395d8ccb"
 }

@@ -1,7 +1,7 @@
 {
   "id": 122,
   "name": "光辉·米瑞斯",
-  "resource_id": 1400122,
+  "resource_id": 2639,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "659472ce"
+  "hash": "7bb56c6a"
 }

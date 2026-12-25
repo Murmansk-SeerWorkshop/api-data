@@ -3,7 +3,7 @@
     "40": {
       "id": 40,
       "name": "圣甲永夜",
-      "resource_id": 1400040,
+      "resource_id": 2442,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "13a5c5c0"
+  "hash": "9d84ea9a"
 }

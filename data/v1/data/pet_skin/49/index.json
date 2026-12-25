@@ -1,7 +1,7 @@
 {
   "id": 49,
   "name": "玄风",
-  "resource_id": 1400049,
+  "resource_id": 2668,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "c250feb8"
+  "hash": "98c610a2"
 }

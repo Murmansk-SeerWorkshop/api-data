@@ -3,7 +3,7 @@
     "885": {
       "id": 885,
       "name": "坎贝尔",
-      "resource_id": 1400885,
+      "resource_id": 1804,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "b4bb3ead"
+  "hash": "7af94e3a"
 }

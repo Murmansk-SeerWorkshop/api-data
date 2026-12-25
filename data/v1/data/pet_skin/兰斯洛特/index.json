@@ -3,7 +3,7 @@
     "20": {
       "id": 20,
       "name": "兰斯洛特",
-      "resource_id": 1400020,
+      "resource_id": 2736,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "476": {
       "id": 476,
       "name": "兰斯洛特",
-      "resource_id": 1400476,
+      "resource_id": 2736,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "8ca49281"
+  "hash": "5cdbf788"
 }

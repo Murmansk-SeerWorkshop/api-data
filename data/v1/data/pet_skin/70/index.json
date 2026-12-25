@@ -1,7 +1,7 @@
 {
   "id": 70,
   "name": "塔拉",
-  "resource_id": 1400070,
+  "resource_id": 390,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "cb8e2880"
+  "hash": "9e590345"
 }

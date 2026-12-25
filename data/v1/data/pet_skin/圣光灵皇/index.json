@@ -3,7 +3,7 @@
     "899": {
       "id": 899,
       "name": "圣光灵皇",
-      "resource_id": 1400899,
+      "resource_id": 2873,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "112f488f"
+  "hash": "efc2204"
 }

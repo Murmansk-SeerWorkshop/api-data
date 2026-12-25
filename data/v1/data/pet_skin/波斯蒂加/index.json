@@ -3,7 +3,7 @@
     "13": {
       "id": 13,
       "name": "波斯蒂加",
-      "resource_id": 1400013,
+      "resource_id": 1836,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "85c926f6"
+  "hash": "a1f6cef6"
 }

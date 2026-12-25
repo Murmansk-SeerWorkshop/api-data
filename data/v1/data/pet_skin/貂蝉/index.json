@@ -3,7 +3,7 @@
     "47": {
       "id": 47,
       "name": "貂蝉",
-      "resource_id": 1400047,
+      "resource_id": 2479,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "4bdb769b"
+  "hash": "45e81b7"
 }

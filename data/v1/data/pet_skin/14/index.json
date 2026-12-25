@@ -1,7 +1,7 @@
 {
   "id": 14,
   "name": "波克尔",
-  "resource_id": 1400014,
+  "resource_id": 12,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "14da096"
+  "hash": "110cb003"
 }

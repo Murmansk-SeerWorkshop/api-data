@@ -3,7 +3,7 @@
     "93": {
       "id": 93,
       "name": "萌伊优",
-      "resource_id": 1400093,
+      "resource_id": 2858,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "6988f1f4"
+  "hash": "15aacd3c"
 }

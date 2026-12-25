@@ -3,7 +3,7 @@
     "108": {
       "id": 108,
       "name": "布鲁",
-      "resource_id": 1400108,
+      "resource_id": 108,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "fc543120"
+  "hash": "dedd289a"
 }

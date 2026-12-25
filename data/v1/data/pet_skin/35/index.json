@@ -1,7 +1,7 @@
 {
   "id": 35,
   "name": "米斯",
-  "resource_id": 1400035,
+  "resource_id": 3080,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "13941ee5"
+  "hash": "c7f8dac5"
 }

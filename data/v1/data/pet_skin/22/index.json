@@ -1,7 +1,7 @@
 {
   "id": 22,
   "name": "伊洛维奇",
-  "resource_id": 1400022,
+  "resource_id": 2789,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "8b1c07ab"
+  "hash": "69b694b1"
 }

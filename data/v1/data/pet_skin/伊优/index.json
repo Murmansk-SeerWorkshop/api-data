@@ -3,7 +3,7 @@
     "627": {
       "id": 627,
       "name": "伊优",
-      "resource_id": 1400627,
+      "resource_id": 4,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "38faeefe"
+  "hash": "c06fb85e"
 }

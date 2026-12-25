@@ -3,7 +3,7 @@
     "568": {
       "id": 568,
       "name": "苍魂·青龙",
-      "resource_id": 1400568,
+      "resource_id": 2545,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "49e1fdbb"
+  "hash": "94efaeab"
 }

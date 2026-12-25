@@ -3,7 +3,7 @@
     "31": {
       "id": 31,
       "name": "龙胆天神",
-      "resource_id": 1400031,
+      "resource_id": 2576,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c068d2ac"
+  "hash": "bde8de34"
 }

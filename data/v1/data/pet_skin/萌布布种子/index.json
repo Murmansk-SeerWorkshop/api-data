@@ -3,7 +3,7 @@
     "83": {
       "id": 83,
       "name": "萌布布种子",
-      "resource_id": 1400083,
+      "resource_id": 2826,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "52583d9d"
+  "hash": "71e6763d"
 }

@@ -3,7 +3,7 @@
     "591": {
       "id": 591,
       "name": "普达",
-      "resource_id": 1400591,
+      "resource_id": 4451,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "685fe2a2"
+  "hash": "be5194d9"
 }

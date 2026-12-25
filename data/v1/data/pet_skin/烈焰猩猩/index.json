@@ -3,7 +3,7 @@
     "631": {
       "id": 631,
       "name": "烈焰猩猩",
-      "resource_id": 1400631,
+      "resource_id": 9,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "882615ff"
+  "hash": "354f362d"
 }

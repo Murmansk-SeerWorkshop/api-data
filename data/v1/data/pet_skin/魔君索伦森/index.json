@@ -3,7 +3,7 @@
     "434": {
       "id": 434,
       "name": "魔君索伦森",
-      "resource_id": 1400434,
+      "resource_id": 3312,
       "enemy_resource_id": null,
       "card_price": 20,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "af43a59f"
+  "hash": "fccef8f9"
 }

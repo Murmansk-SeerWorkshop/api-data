@@ -3,7 +3,7 @@
     "8": {
       "id": 8,
       "name": "暗夜邪龙",
-      "resource_id": 1400008,
+      "resource_id": 2657,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "227": {
       "id": 227,
       "name": "暗夜邪龙",
-      "resource_id": 1400227,
+      "resource_id": 2657,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "f5a4ef5c"
+  "hash": "c6d611a8"
 }

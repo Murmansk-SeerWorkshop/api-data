@@ -3,7 +3,7 @@
     "25": {
       "id": 25,
       "name": "小沧",
-      "resource_id": 1400025,
+      "resource_id": 3109,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "79fbf34c"
+  "hash": "d32289d5"
 }

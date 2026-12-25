@@ -1,7 +1,7 @@
 {
   "id": 647,
   "name": "黄金布布",
-  "resource_id": 1400647,
+  "resource_id": 301,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "64fc9164"
+  "hash": "713063ee"
 }

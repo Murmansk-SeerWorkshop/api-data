@@ -3,7 +3,7 @@
     "117": {
       "id": 117,
       "name": "赛特",
-      "resource_id": 1400117,
+      "resource_id": 897,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "1e598362"
+  "hash": "fe3459c2"
 }

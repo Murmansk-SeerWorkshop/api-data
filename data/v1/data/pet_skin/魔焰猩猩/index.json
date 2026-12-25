@@ -3,7 +3,7 @@
     "85": {
       "id": 85,
       "name": "魔焰猩猩",
-      "resource_id": 1400085,
+      "resource_id": 309,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "632": {
       "id": 632,
       "name": "魔焰猩猩",
-      "resource_id": 1400632,
+      "resource_id": 309,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "203a50b7"
+  "hash": "f83487b8"
 }

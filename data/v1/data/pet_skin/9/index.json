@@ -1,7 +1,7 @@
 {
   "id": 9,
   "name": "塔奥",
-  "resource_id": 1400009,
+  "resource_id": 3143,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "d394ed58"
+  "hash": "60963931"
 }

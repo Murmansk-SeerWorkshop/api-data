@@ -3,7 +3,7 @@
     "538": {
       "id": 538,
       "name": "天道魂帝",
-      "resource_id": 1400538,
+      "resource_id": 3382,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "727176ca"
+  "hash": "a4753723"
 }

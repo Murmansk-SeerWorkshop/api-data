@@ -3,7 +3,7 @@
     "46": {
       "id": 46,
       "name": "昭烈帝刘备",
-      "resource_id": 1400046,
+      "resource_id": 2512,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c29c66a5"
+  "hash": "164f0b79"
 }

@@ -3,7 +3,7 @@
     "826": {
       "id": 826,
       "name": "凯兮",
-      "resource_id": 1400826,
+      "resource_id": 2402,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "d2d5405d"
+  "hash": "47bf4978"
 }

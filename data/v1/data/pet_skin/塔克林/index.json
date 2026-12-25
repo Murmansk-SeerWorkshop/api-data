@@ -3,7 +3,7 @@
     "61": {
       "id": 61,
       "name": "塔克林",
-      "resource_id": 1400061,
+      "resource_id": 274,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "965b0842"
+  "hash": "77e07138"
 }

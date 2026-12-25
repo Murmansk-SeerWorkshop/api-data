@@ -3,7 +3,7 @@
     "406": {
       "id": 406,
       "name": "机械塔克林",
-      "resource_id": 1400406,
+      "resource_id": 1337,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "424": {
       "id": 424,
       "name": "机械塔克林",
-      "resource_id": 1400424,
+      "resource_id": 1337,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "2be50aa"
+  "hash": "6b733572"
 }

@@ -1,7 +1,7 @@
 {
   "id": 793,
   "name": "卡尔玛",
-  "resource_id": 1400793,
+  "resource_id": 2058,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "4c2f55da"
+  "hash": "7ec612b7"
 }

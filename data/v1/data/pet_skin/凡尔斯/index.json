@@ -3,7 +3,7 @@
     "651": {
       "id": 651,
       "name": "凡尔斯",
-      "resource_id": 1400651,
+      "resource_id": 2988,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c7fb125d"
+  "hash": "7dbd28e"
 }

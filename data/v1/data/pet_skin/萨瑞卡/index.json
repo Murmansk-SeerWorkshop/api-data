@@ -3,7 +3,7 @@
     "112": {
       "id": 112,
       "name": "萨瑞卡",
-      "resource_id": 1400112,
+      "resource_id": 929,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -24,7 +24,7 @@
     "785": {
       "id": 785,
       "name": "萨瑞卡",
-      "resource_id": 1400785,
+      "resource_id": 929,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -43,5 +43,5 @@
       "sub_type": null
     }
   },
-  "hash": "2616ed28"
+  "hash": "2dbffc08"
 }

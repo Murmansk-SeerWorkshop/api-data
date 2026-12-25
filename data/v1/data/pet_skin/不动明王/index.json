@@ -3,7 +3,7 @@
     "449": {
       "id": 449,
       "name": "不动明王",
-      "resource_id": 1400449,
+      "resource_id": 2667,
       "enemy_resource_id": null,
       "card_price": 15,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "2acac24f"
+  "hash": "cbf67a91"
 }

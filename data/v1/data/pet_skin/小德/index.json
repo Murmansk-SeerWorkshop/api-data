@@ -3,7 +3,7 @@
     "196": {
       "id": 196,
       "name": "小德",
-      "resource_id": 1400196,
+      "resource_id": 3338,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "382da1ff"
+  "hash": "5db73192"
 }

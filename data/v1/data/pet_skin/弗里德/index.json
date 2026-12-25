@@ -3,7 +3,7 @@
     "657": {
       "id": 657,
       "name": "弗里德",
-      "resource_id": 1400657,
+      "resource_id": 2959,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "6a436cc0"
+  "hash": "2eb45d58"
 }

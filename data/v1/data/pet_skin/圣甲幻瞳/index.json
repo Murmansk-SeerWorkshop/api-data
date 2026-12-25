@@ -3,7 +3,7 @@
     "38": {
       "id": 38,
       "name": "圣甲幻瞳",
-      "resource_id": 1400038,
+      "resource_id": 2478,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "ea70cb9d"
+  "hash": "65340a54"
 }

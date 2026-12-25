@@ -3,7 +3,7 @@
     "672": {
       "id": 672,
       "name": "海瑟薇",
-      "resource_id": 1400672,
+      "resource_id": 3211,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "e92f800a"
+  "hash": "ef7464e"
 }

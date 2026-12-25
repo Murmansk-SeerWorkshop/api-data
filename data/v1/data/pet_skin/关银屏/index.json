@@ -3,7 +3,7 @@
     "677": {
       "id": 677,
       "name": "关银屏",
-      "resource_id": 1400677,
+      "resource_id": 3454,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "497259d7"
+  "hash": "1b155dfa"
 }

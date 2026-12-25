@@ -1,7 +1,7 @@
 {
   "id": 776,
   "name": "霍德尔",
-  "resource_id": 1400776,
+  "resource_id": 3200,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "2f5bbb4f"
+  "hash": "db46ac45"
 }

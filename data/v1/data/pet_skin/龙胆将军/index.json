@@ -3,7 +3,7 @@
     "32": {
       "id": 32,
       "name": "龙胆将军",
-      "resource_id": 1400032,
+      "resource_id": 2575,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "7ec1301a"
+  "hash": "3fdd9ed9"
 }

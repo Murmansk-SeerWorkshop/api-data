@@ -3,7 +3,7 @@
     "95": {
       "id": 95,
       "name": "弗瑞",
-      "resource_id": 1400095,
+      "resource_id": 2963,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "79d6af71"
+  "hash": "9aef1368"
 }

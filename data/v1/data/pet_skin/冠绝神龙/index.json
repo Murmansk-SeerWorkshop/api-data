@@ -3,7 +3,7 @@
     "533": {
       "id": 533,
       "name": "冠绝神龙",
-      "resource_id": 1400533,
+      "resource_id": 3960,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "bc5caa9b"
+  "hash": "e8a3ede6"
 }

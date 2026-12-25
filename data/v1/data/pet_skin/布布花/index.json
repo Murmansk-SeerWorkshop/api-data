@@ -3,7 +3,7 @@
     "625": {
       "id": 625,
       "name": "布布花",
-      "resource_id": 1400625,
+      "resource_id": 3,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "59d5a5d4"
+  "hash": "c60baa9e"
 }

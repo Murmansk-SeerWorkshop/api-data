@@ -1,7 +1,7 @@
 {
   "id": 851,
   "name": "吉尼亚斯",
-  "resource_id": 1400851,
+  "resource_id": 147,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "47d9d6b9"
+  "hash": "b80ea7c"
 }

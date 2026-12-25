@@ -3,7 +3,7 @@
     "58": {
       "id": 58,
       "name": "乔德",
-      "resource_id": 1400058,
+      "resource_id": 3034,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "99a3cdd1"
+  "hash": "7ded8e69"
 }

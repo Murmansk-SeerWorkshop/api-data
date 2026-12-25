@@ -3,7 +3,7 @@
     "5": {
       "id": 5,
       "name": "小乔",
-      "resource_id": 1400005,
+      "resource_id": 3191,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "3f434264"
+  "hash": "4bc12381"
 }

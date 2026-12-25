@@ -3,7 +3,7 @@
     "81": {
       "id": 81,
       "name": "蒙娜布布",
-      "resource_id": 1400081,
+      "resource_id": 302,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "d0f4523d"
+  "hash": "e6b51b49"
 }

@@ -3,7 +3,7 @@
     "702": {
       "id": 702,
       "name": "闪光皮皮",
-      "resource_id": 1400702,
+      "resource_id": 164,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "264ce765"
+  "hash": "5a5b525b"
 }

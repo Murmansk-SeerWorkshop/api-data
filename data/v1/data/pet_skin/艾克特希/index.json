@@ -3,7 +3,7 @@
     "614": {
       "id": 614,
       "name": "艾克特希",
-      "resource_id": 1400614,
+      "resource_id": 4613,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "823f2aea"
+  "hash": "747d5e90"
 }

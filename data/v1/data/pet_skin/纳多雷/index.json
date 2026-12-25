@@ -3,7 +3,7 @@
     "710": {
       "id": 710,
       "name": "纳多雷",
-      "resource_id": 1400710,
+      "resource_id": 88,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "87e9a0d9"
+  "hash": "2fff056d"
 }

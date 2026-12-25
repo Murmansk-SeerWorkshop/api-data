@@ -3,7 +3,7 @@
     "270": {
       "id": 270,
       "name": "蒙塔",
-      "resource_id": 1400270,
+      "resource_id": 1203,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "3757f038"
+  "hash": "4be78356"
 }

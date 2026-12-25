@@ -1,7 +1,7 @@
 {
   "id": 846,
   "name": "阿娅",
-  "resource_id": 1400846,
+  "resource_id": 3399,
   "enemy_resource_id": null,
   "card_price": null,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "a219ae55"
+  "hash": "e524ec3e"
 }

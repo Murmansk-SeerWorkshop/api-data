@@ -3,7 +3,7 @@
     "443": {
       "id": 443,
       "name": "阿兰",
-      "resource_id": 1400443,
+      "resource_id": 3231,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "c99726fc"
+  "hash": "1fca9cd5"
 }

@@ -3,7 +3,7 @@
     "598": {
       "id": 598,
       "name": "天尊·白虎",
-      "resource_id": 1400598,
+      "resource_id": 2581,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "bf8593d8"
+  "hash": "db55d829"
 }

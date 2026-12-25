@@ -3,7 +3,7 @@
     "633": {
       "id": 633,
       "name": "科罗克娜",
-      "resource_id": 1400633,
+      "resource_id": 3351,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "f8eb03fb"
+  "hash": "f944794d"
 }

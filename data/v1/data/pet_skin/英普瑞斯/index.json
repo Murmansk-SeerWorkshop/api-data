@@ -3,7 +3,7 @@
     "120": {
       "id": 120,
       "name": "英普瑞斯",
-      "resource_id": 1400120,
+      "resource_id": 1756,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "26780b5d"
+  "hash": "4f66bb07"
 }

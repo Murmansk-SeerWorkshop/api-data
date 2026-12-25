@@ -3,7 +3,7 @@
     "628": {
       "id": 628,
       "name": "巴鲁斯",
-      "resource_id": 1400628,
+      "resource_id": 6,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "11dd7706"
+  "hash": "821478bc"
 }

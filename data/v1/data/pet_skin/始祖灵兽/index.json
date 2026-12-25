@@ -3,7 +3,7 @@
     "716": {
       "id": 716,
       "name": "始祖灵兽",
-      "resource_id": 1400716,
+      "resource_id": 811,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "bcb43342"
+  "hash": "8dff266"
 }

@@ -1,7 +1,7 @@
 {
   "id": 53,
   "name": "云云",
-  "resource_id": 1400053,
+  "resource_id": 2564,
   "enemy_resource_id": null,
   "card_price": 10,
   "diamond_price": null,
@@ -18,5 +18,5 @@
   },
   "series": null,
   "sub_type": null,
-  "hash": "de83852"
+  "hash": "a665c1"
 }

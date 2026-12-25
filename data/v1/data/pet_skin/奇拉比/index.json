@@ -3,7 +3,7 @@
     "77": {
       "id": 77,
       "name": "奇拉比",
-      "resource_id": 1400077,
+      "resource_id": 2967,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "8d0108f9"
+  "hash": "92e5a2e7"
 }

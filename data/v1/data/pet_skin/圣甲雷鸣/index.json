@@ -3,7 +3,7 @@
     "36": {
       "id": 36,
       "name": "圣甲雷鸣",
-      "resource_id": 1400036,
+      "resource_id": 2460,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "af7628ca"
+  "hash": "c3b4f1d4"
 }

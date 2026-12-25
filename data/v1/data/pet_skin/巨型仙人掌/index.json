@@ -3,7 +3,7 @@
     "704": {
       "id": 704,
       "name": "巨型仙人掌",
-      "resource_id": 1400704,
+      "resource_id": 18,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "f07e5ee5"
+  "hash": "993f88df"
 }

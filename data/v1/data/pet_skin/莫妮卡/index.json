@@ -3,7 +3,7 @@
     "819": {
       "id": 819,
       "name": "莫妮卡",
-      "resource_id": 1400819,
+      "resource_id": 3355,
       "enemy_resource_id": null,
       "card_price": null,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "90e62081"
+  "hash": "6509224f"
 }

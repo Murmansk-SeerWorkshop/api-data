@@ -3,7 +3,7 @@
     "115": {
       "id": 115,
       "name": "托达",
-      "resource_id": 1400115,
+      "resource_id": 864,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "6c9089c5"
+  "hash": "97f7ccf2"
 }

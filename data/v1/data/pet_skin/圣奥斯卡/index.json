@@ -3,7 +3,7 @@
     "275": {
       "id": 275,
       "name": "圣奥斯卡",
-      "resource_id": 1400275,
+      "resource_id": 2377,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "9ded33f7"
+  "hash": "83dabf06"
 }

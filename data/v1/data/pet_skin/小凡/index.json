@@ -3,7 +3,7 @@
     "76": {
       "id": 76,
       "name": "小凡",
-      "resource_id": 1400076,
+      "resource_id": 2996,
       "enemy_resource_id": null,
       "card_price": 10,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "507b514"
+  "hash": "435d0432"
 }

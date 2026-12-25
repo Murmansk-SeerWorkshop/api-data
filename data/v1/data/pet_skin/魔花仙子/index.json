@@ -3,7 +3,7 @@
     "404": {
       "id": 404,
       "name": "魔花仙子",
-      "resource_id": 1400404,
+      "resource_id": 29,
       "enemy_resource_id": null,
       "card_price": 6,
       "diamond_price": null,
@@ -22,5 +22,5 @@
       "sub_type": null
     }
   },
-  "hash": "fc08aa34"
+  "hash": "d51e48d6"
 }
