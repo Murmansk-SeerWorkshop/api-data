@@ -3,10 +3,10 @@
   "api_version": "v1",
   "generator_name": "solaris",
   "generator_version": "106.12.4",
-  "generate_time": "2026-12-25T08:00:45.099919Z",
+  "generate_time": "2026-12-25T21:34:03.626348Z",
   "data_source": "https://github.com/Murmansk-SeerWorkshop/config-sources.git",
-  "data_version": "20261224220048",
+  "data_version": "20261225161810",
   "patch_source": "https://github.com/Murmansk-SeerWorkshop/patch-sources.git",
   "patch_version": "45b8bc9cc142f288a1fc8fd8ca511371a967c0bc",
-  "hash": "84b5e756"
+  "hash": "42ff9c90"
 }
