@@ -416,6 +416,10 @@
       "url": "https://api.seerapi.com/v1/skill/38642"
     },
     {
+      "id": 38699,
+      "url": "https://api.seerapi.com/v1/skill/38699"
+    },
+    {
       "id": 36800,
       "url": "https://api.seerapi.com/v1/skill/36800"
     }
@@ -426,5 +430,5 @@
       "url": "https://api.seerapi.com/v1/skill_effect_type_tag/59570"
     }
   ],
-  "hash": "a67127f8"
+  "hash": "292d6e2b"
 }
